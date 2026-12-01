@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.0
+
+Version bump. Rolls up 2.1.10:
+
+- Forever: blacklist presets now list spells that exist on Forever. New Forever-only groups for buffs (class raid buffs, paladin blessings including the Greater ones, armors / shields, utility buffs including the battleground Preparation buff, food / drink / elixirs) and debuffs (Resurrection / Ghost, Forbearance / Weakened Soul, Recently Bandaged, Honorless Target, Dazed, Sated); one entry covers every rank of a spell. On your own, party and raid frames the game only lets the addon hide some debuffs, so the debuff presets mainly work on enemy target frames. Retail presets are unchanged.
+
 ## 2.1.9
 
 - Fix: frames anchored to another addon's frame (Anchor To > Existing Frame, or Essential Cooldowns) now find it after login / reload without toggling the option. Some addons create their frame a few seconds after login; Framework now keeps looking for it for up to a minute after login or a loading screen (once a second, and when an addon loads or combat ends) and anchors as soon as the frame is there. The Battle Res tracker does the same. If that frame never appears, nothing changes: your frame stays at its normal screen position, as before.
