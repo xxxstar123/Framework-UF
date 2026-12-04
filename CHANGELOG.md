@@ -1,5 +1,30 @@
 # Changelog
 
+## 2.2.3
+
+- Change: new buff and debuff icons no longer fade in; they appear at once. This should also stop the icons on the player and target frames blinking when you change target or when combat ends.
+- Fix: switching from one target to another refreshes the target frame once instead of repeating the full refresh half a second later.
+- Fixed: the Unit Frames and Colors options pages could show an empty page.
+- Interface: added 12.1.7 (120107) so the game no longer marks the addon out of date.
+
+## 2.2.2
+
+- **New options look ("Obsidian Slate")**: the options window is flat and dark with calm colours (no stone texture, no gold, no Blizzard button art) and one accent colour that follows your class (softened class colours). A header strip (FRAMEWORK, version, active profile, close), **one row of tabs** under it (Profiles, Unit Frames, Colors, Global Style, Misc; the window opens on Profiles the first time after a login or /reload) and a bottom bar (Reset Window, **Edit Mode**: the one Edit Mode button) with a **resize grip** in the corner that scales the window (60 % to 150 %, never past the screen; saved for the account). The window is a portrait rectangle of about 640 x 700. **/fw resetwindow** puts its size and place back; a damaged saved place opens it centred.
+- **Window size**: the window opens at 100 % (the game's UI scale, as in 2.2.1) on every screen. A tall tab (the Size & Copy drawer) only shrinks it as far as the screen needs. The new **Window Scale** slider on the **Misc** tab (60 % to 150 %) and the resize grip change the same saved size and follow each other; both sliders apply when you let go. **Reset Window** and `/fw resetwindow` put it back to 100 %. **Options UI Font Size** moved from Global Style to the Misc tab, next to it (same setting, same range). Box and control borders are always exactly 1 screen pixel thick, at any window size.
+- Alignment: one spacing system for the whole window (box padding, gaps, control heights), labels the same distance above dropdowns, sliders and edit boxes, sliders centred in their row, checkboxes centred on the control beside them, boxes of a page ending on the same right edge, an even header strip.
+- All controls are restyled: checkboxes (accent fill), sliders (accent thumb and fill, value box, min / max), edit boxes, dropdowns (the list follows the window's size), buttons, colour swatches, list rows, popups and scroll bars. Option sections are boxes with their small title above the box.
+- **Global Style > Options UI Accent Color**: Class Color (default), any of the 13 class colours, or Custom; it applies at once, no reload, and is saved for the account. A saved "Class Color" used to mean Blizzard gold and now means your class colour; a damaged saved value falls back to the class colour.
+- **Unit Frames**: a row of the units (Player, Target, ToT, Focus, Pet, Boss), the unit bar, then a row of the unit's sections (Widgets, Bar Style, Fader, Visibility) with the chosen section under it.
+- **Profiles**: the Profile row (profile, New, Copy, Rename, Delete, Import, Export) across the top, then two columns of boxes: Profile per Spec, Copy Profile From, Backups | Profile Situations, **Hide Blizzard Frames** (the boxes are right in the tab now, no popup; they show what is saved); the page fits without scrolling. The old Blizzard Frames button, its popup and its first-run help tip are gone. **Use Scaling** and **Dummy Anchors** moved to a General box on the **Misc** tab.
+- Edit Mode: the panel (same height) and its Live preview checklist have the flat look, the grid options in a box. The grid's centre lines and the cast bar / power bar boxes use the accent colour instead of gold (an accent close to the blue unit boxes uses a soft rose for those boxes).
+- Edit Mode with the options window open: the Edit Mode panel and its positioning popups use the options window's size while it is open (otherwise 100 % as before). When there is no room beside the window (an enlarged window on a narrow screen), the window moves to the nearer screen edge and shrinks just enough, also when you switch tabs meanwhile (only for Edit Mode: ending it brings back your window size), so the panel and the popups never cover it.
+- A window place saved by 2.2.1 or older is reset once (the window has a new shape and an old place near a screen edge would hide its header); drag it where you want it again.
+- The Battle Res bar uses the accent colour (it was gold) and follows an accent change at once. Tooltip highlight words use the accent colour; the minimap tooltip title and hints are no longer gold.
+
+## 2.2.1
+
+- Retail blacklist presets: Deserter (new ID), Mark of the Wild, resource auras Maelstrom Weapon / Void Metamorphosis / Collapsing Star.
+
 ## 2.2.0
 
 Version bump. Rolls up 2.1.10:
