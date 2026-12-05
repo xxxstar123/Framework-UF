@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.4
+
+- Options window: every page fills the window down to the bottom bar (no empty gap), and switching sections inside a tab no longer changes the window height.
+- A bigger Options UI Font Size no longer cuts or crowds text: unit buttons size to their names, labels above sliders and dropdowns grow downwards, the widget list and dropdowns show their whole text, Battle Res Tracker labels sit inside their box, and Global Style labels can no longer hide behind their box.
+- Spacing: a row under a slider no longer touches the slider's numbers, and the Profile per Spec box fits all four dropdowns.
+- Polish and wording: the aura Sort entry "Blizzard default" now reads "Default", the exclusive filter boxes drop the " - Blizzard" ending, Profile Situations spec buttons show the spec icon only (name in the tooltip), the Aura Engine box lost its empty band, small gaps on Global Style.
+- Your profiles and settings are unchanged.
+
 ## 2.2.3
 
 - Change: new buff and debuff icons no longer fade in; they appear at once. This should also stop the icons on the player and target frames blinking when you change target or when combat ends.
