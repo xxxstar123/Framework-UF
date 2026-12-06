@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.5
+
+- New: right-click a totem icon to cancel the totem (needs Show Tooltip on for the totem icons; a secure button over the icon does it, because DestroyTotem is protected; the totem slot is read out of combat only).
+- Change: the window headers show the addon logo instead of the orange square.
+
 ## 2.2.4
 
 - Options window: every page fills the window down to the bottom bar (no empty gap), and switching sections inside a tab no longer changes the window height.
