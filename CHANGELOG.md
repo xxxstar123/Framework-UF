@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.2.6
+
+- Fixed: Raid Frame Manager in "Show on Hover" mode now fades the way AutoHideUI does: only the manager itself gets an alpha, a ticker reads the mouse over the panel and its arrow, and nothing is hooked on its child frames or on Blizzard's collapse / expand functions, so clicking the arrow to open and collapse is plain Blizzard code.
+- Change: Misc tab: the Battle Res Tracker box is one row (Enabled, Size); its anchor, point and offset controls are gone because Edit Mode already has them. The Hide tooltip in combat tick no longer crowds the Window Scale slider, and the Combat Timer box is full height again.
+- New: Misc tab > General: "Hide tooltip in combat" hides the unit frame tooltip (and the Blizzard-engine aura icon tooltips) while you are in combat. It is the saved setting that had no checkbox until now.
+
 ## 2.2.5
 
 - New: right-click a totem icon to cancel the totem (needs Show Tooltip on for the totem icons; a secure button over the icon does it, because DestroyTotem is protected; the totem slot is read out of combat only).
