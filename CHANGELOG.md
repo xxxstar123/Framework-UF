@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.2.7
+
+- Fixed: Raid Frame Manager in "Show on Hover" mode now fades the way AutoHideUI does: only the manager itself gets an alpha, a ticker reads the mouse over the panel and its arrow, and nothing is hooked on its child frames or on Blizzard's collapse / expand functions, so clicking the arrow to open and collapse is plain Blizzard code. The panel body can no longer end up blank or stuck.
+- Change: Misc tab: the Battle Res Tracker box is one row (Enabled, Size); its anchor, point and offset controls are gone because Edit Mode already has them. The Hide tooltip in combat tick no longer crowds the Window Scale slider, and the Combat Timer box is full height again.
+
 ## 2.2.6
 
 - Fixed: Raid Frame Manager in "Show on Hover" mode now fades the way AutoHideUI does: only the manager itself gets an alpha, a ticker reads the mouse over the panel and its arrow, and nothing is hooked on its child frames or on Blizzard's collapse / expand functions, so clicking the arrow to open and collapse is plain Blizzard code.
