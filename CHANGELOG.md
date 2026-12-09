@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.8
+
+- Fixed: the Totems widget could throw a protected-function error (ADDON_ACTION_BLOCKED) in combat when a totem icon appeared or went away. The right-click cancel button no longer sits inside the totem icon; it is laid over it from outside, so the icons can show and hide in combat again. Right-click to cancel a totem works as before.
+
 ## 2.2.7
 
 - Fixed: Raid Frame Manager in "Show on Hover" mode now fades the way AutoHideUI does: only the manager itself gets an alpha, a ticker reads the mouse over the panel and its arrow, and nothing is hooked on its child frames or on Blizzard's collapse / expand functions, so clicking the arrow to open and collapse is plain Blizzard code. The panel body can no longer end up blank or stuck.
