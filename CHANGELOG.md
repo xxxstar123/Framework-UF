@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.9
+
+- Change: the Combat Timer's position now has its own Edit Mode box, like the Battle Res Tracker: drag it where you want, or click it to pick what it is anchored to, the anchor point and the X / Y offsets. These controls are gone from the Misc tab's Combat Timer box, which keeps its look options (Enabled, Reset on Boss, Hide Out of Combat, Keep Time, Shadow, Prefix, Suffix, Color, Font, Outline, Size). Your saved Combat Timer position is kept.
+
 ## 2.2.8
 
 - Fixed: the Totems widget could throw a protected-function error (ADDON_ACTION_BLOCKED) in combat when a totem icon appeared or went away. The right-click cancel button no longer sits inside the totem icon; it is laid over it from outside, so the icons can show and hide in combat again. Right-click to cancel a totem works as before.
