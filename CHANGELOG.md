@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.3.1
+
+- New: **Color by difficulty (hostile)** checkbox on the Level text page (off by default). When on, the level of a unit you can attack takes the game's difficulty colour against your own level (grey, green, yellow, orange, red), and it updates when you level up. Friendly players and NPCs, your own frame and pets, and enemies whose level is hidden or unknown (??) keep the Color dropdown's colour (Class Color or Custom Color). The Color dropdown itself is unchanged.
+- Fixed: Level text showed ?? for some players (level 60) that the game reports through UnitLevel; it now falls back to UnitLevel.
+
+## 2.3.0
+
+- New: **Hide my own** on the debuffs' Midnight Aura Engine box (next to Non-player only): hides only the debuffs you cast. Debuffs from other players (an enemy Warlock's DoTs on your target) and from NPCs / bosses stay. Works on its own or together with Non-player only. Off by default.
+- Fixed: the **Non-player only** tooltip said "Only auras not cast by you or your pet", but the option hides auras cast by any player or pet (yours and other players'); NPC / boss auras stay. The option itself works as before; only its tooltip changed.
+
 ## 2.2.9
 
 - Change: the Combat Timer's position now has its own Edit Mode box, like the Battle Res Tracker: drag it where you want, or click it to pick what it is anchored to, the anchor point and the X / Y offsets. These controls are gone from the Misc tab's Combat Timer box, which keeps its look options (Enabled, Reset on Boss, Hide Out of Combat, Keep Time, Shadow, Prefix, Suffix, Color, Font, Outline, Size). Your saved Combat Timer position is kept.
