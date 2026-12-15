@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.2
+
+- Fixed: Edit Mode live preview now really hides what you untick in Preview features, including the texts, the power bar and the class bar. An unticked power bar leaves its empty space on the frame. Your frames outside Edit Mode are unchanged.
+
 ## 2.3.1
 
 - New: **Color by difficulty (hostile)** checkbox on the Level text page (off by default). When on, the level of a unit you can attack takes the game's difficulty colour against your own level (grey, green, yellow, orange, red), and it updates when you level up. Friendly players and NPCs, your own frame and pets, and enemies whose level is hidden or unknown (??) keep the Color dropdown's colour (Class Color or Custom Color). The Color dropdown itself is unchanged.
