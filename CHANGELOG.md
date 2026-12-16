@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.3
+
+- New: TargetTarget option "Disable while solo" (next to the Enabled tick). Ticked, the ToT frame is turned off while you are not in a group and comes back when you join one. Off by default.
+
 ## 2.3.2
 
 - Fixed: Edit Mode live preview now really hides what you untick in Preview features, including the texts, the power bar and the class bar. An unticked power bar leaves its empty space on the frame. Your frames outside Edit Mode are unchanged.
