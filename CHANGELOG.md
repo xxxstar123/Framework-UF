@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.4
+
+- New: Missing Raid Buffs (Misc tab, off by default). Shows an icon for each group buff someone is missing (Fortitude, Mark of the Wild, Skyfury, Arcane Intellect, Battle Shout, Blessing of the Bronze) when the group has a class that can give it. Options: per-buff ticks, direction, icon size, count, movable. Checked out of combat only.
+
 ## 2.3.3
 
 - New: TargetTarget option "Disable while solo" (next to the Enabled tick). Ticked, the ToT frame is turned off while you are not in a group and comes back when you join one. Off by default.
