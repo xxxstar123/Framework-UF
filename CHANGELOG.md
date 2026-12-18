@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.3.5
+
+- Changed: lower memory use. The options window builds its pages when you first open them, the old Lua aura icons are no longer built where Blizzard's own aura containers are used, profile backups are stored compressed, and the aura alias list is loaded only when a custom spell ID needs it (new companion folder Framework_Aliases; keep it next to Framework). Nothing in your settings changes.
+- Fixed: after Reset All on the Bars tab the Auras icon options now refresh at once.
+
+This update adds a companion folder (Framework_Aliases). Restart the game once after updating so it loads; /reload is not enough.
+
 ## 2.3.4
 
 - New: Missing Raid Buffs (Misc tab, off by default). Shows an icon for each group buff someone is missing (Fortitude, Mark of the Wild, Skyfury, Arcane Intellect, Battle Shout, Blessing of the Bronze) when the group has a class that can give it. Options: per-buff ticks, direction, icon size, count, movable. Checked out of combat only.
