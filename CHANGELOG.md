@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.8
+
+- Fixed: Missing Raid Buffs now shows inside dungeons and raids while you are out of combat. It stays hidden in combat, during boss encounters, throughout a Mythic+ run and in battlegrounds.
+
 ## 2.3.7
 
 - Changed: aura Sort now defaults to "Duration" (pure time left, soonest first). The two time entries were also renamed: "Duration" is the plain time sort, "Mine first" is the game's order that puts your own and priority auras in front and sorts by time inside each block. Frames you already have keep their current sort; pick "Duration" if your icons were not in time order.
