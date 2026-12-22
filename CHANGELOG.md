@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.3.9
+
+- New: Misc tab > Changelog: a button opens the full changelog, newest first, in a movable window. Drag its title bar to move it, and close it with Escape or the Close button.
+
 ## 2.3.8
 
 - Fixed: Missing Raid Buffs now shows inside dungeons and raids while you are out of combat. It stays hidden in combat, during boss encounters, throughout a Mythic+ run and in battlegrounds.
