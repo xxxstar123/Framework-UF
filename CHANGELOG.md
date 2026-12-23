@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.0
+
+- Fixed: raid target mark icons on unit frames no longer error when the game protects the mark value in combat. Marks keep showing, and the Edit Mode preview is unchanged.
+
 ## 2.3.9
 
 - New: Misc tab > Changelog: a button opens the full changelog, newest first, in a movable window. Drag its title bar to move it, and close it with Escape or the Close button.
