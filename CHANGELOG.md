@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.4.1
+
+New: Raid Target Marks and World Markers tool on the Misc tab - place /tm target marks and world markers from secure buttons. Needs a full restart, not just /reload, to show up.
+
 ## 2.4.0
 
 - Fixed: raid target mark icons on unit frames no longer error when the game protects the mark value in combat. Marks keep showing, and the Edit Mode preview is unchanged.
