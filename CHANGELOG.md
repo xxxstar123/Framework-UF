@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.4.3
+
+Fixed: Missing Raid Buffs: clicking its box in Edit Mode now opens its options popup with the per-buff ticks, Show count, Direction and Icon Size. The Misc tab keeps just Enabled. Changes apply at once, and still wait for combat to end.
+
+## 2.4.2
+
+Fixed: Raid Marks: clicking its box in Edit Mode now opens its options popup, and the Mode dropdown lives there instead of in the Misc tab. The Misc tab keeps Enabled and Show when solo. Mode changes apply at once, and still wait for combat to end.
+
 ## 2.4.1
 
 New: Raid Target Marks and World Markers tool on the Misc tab - place /tm target marks and world markers from secure buttons. Needs a full restart, not just /reload, to show up.
