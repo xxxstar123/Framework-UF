@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.4.4
+
+- Fixed: Edit Mode options now open again when you click any Edit Mode element (Battle Res, Combat Timer, Raid Marks, Missing Raid Buffs and the unit frames) - clicking a box did nothing in 2.4.3.
+- New: Preview features: All and None buttons on the popout's title row, left of the close button. All ticks every feature, None unticks every one, and the live preview follows at once.
+
 ## 2.4.3
 
 Fixed: Missing Raid Buffs: clicking its box in Edit Mode now opens its options popup with the per-buff ticks, Show count, Direction and Icon Size. The Misc tab keeps just Enabled. Changes apply at once, and still wait for combat to end.
