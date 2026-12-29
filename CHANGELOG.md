@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.4.5
+
+- Changed: the Misc tab is laid out in two columns. Battle Res Tracker sits next to Raid Marks, Missing Raid Buffs next to the Raid Frame Manager, and General runs along the bottom. Boxes in the same row start and end together, the Battle Res box no longer has a wide empty strip in it, and the options window stays the same height when you open the tab.
+- Changed: the Battle Res size slider moved out of the Misc tab into the Battle Res options popup you get by clicking it in Edit Mode. Your saved size is untouched and dragging the slider resizes the tracker while you watch.
+- Changed: the tick inside a Misc tab box now reads Enabled instead of repeating the box title.
+- Changed: Options UI Accent Color and its colour swatch moved into the Misc tab's General box, next to Window Scale and Options UI Font Size.
+- Changed: the Framework UI Scale, Strata & Font box is one row now - Scale, Strata, Use Game Font and Show Minimap Button side by side - instead of a tall box with a dead strip under it.
+- Fixed: option tooltips wrap instead of running across the whole screen in one line.
+- Fixed: Health Loss and Health Bar colour gradients were stuck in combat and only moved again when the fight ended. They now follow your health the whole time. A dead unit still keeps the class colour in the class-colour threshold modes.
+- Changed: the three threshold choices in Health Loss Color and Health Bar Color now say what they do - Colors 1-2-3, Full / Low: Class Color and Full / Low: Class Dark - instead of A, B and C. Your choice is unchanged.
+
 ## 2.4.4
 
 - Fixed: Edit Mode options now open again when you click any Edit Mode element (Battle Res, Combat Timer, Raid Marks, Missing Raid Buffs and the unit frames) - clicking a box did nothing in 2.4.3.
