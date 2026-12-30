@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.4.6
+
+- New: **Ready & Pull** on the Misc tab (Tools box, off by default) - a small two-button widget for group leaders and raid assists. The Ready button starts a ready check and then shows a live count of who has answered on a draining bar; right-click it for a role check instead. The Pull button starts the game's own countdown, the one everyone in the group sees and hears, and right-click cancels it. The widget only appears while you are in a group and hold lead or assist, and it hides itself again the moment you lose it.
+- New: the Pull button also follows a countdown somebody else starts, so it reads the same numbers the rest of the group is watching. A battleground gate timer or a Mythic+ key countdown no longer drives it.
+- New: position Ready & Pull by dragging it in Edit Mode, and click it there to set how many seconds the pull counts down from. The Misc tab keeps only its Enabled tick.
+
 ## 2.4.5
 
 - Changed: the Misc tab is laid out in two columns. Battle Res Tracker sits next to Raid Marks, Missing Raid Buffs next to the Raid Frame Manager, and General runs along the bottom. Boxes in the same row start and end together, the Battle Res box no longer has a wide empty strip in it, and the options window stays the same height when you open the tab.
