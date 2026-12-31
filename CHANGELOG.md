@@ -1,5 +1,19 @@
 # Changelog
 
+## 3.0.0 (beta)
+
+- Beta: build 3 of Framework. Back up your settings before trying a beta.
+- New: party and raid frames, off until you switch them on (Unit Frames > Party / Raid), with Edit Mode boxes and a preview even when you are alone.
+- New: Healer tab - party / raid indicators, cooldown lanes, Missing Buffs, Targeted Spells and Placed Buffs.
+- New: click casting on every unit frame, with a spell picker for your class.
+- New: Profile Situations - switch profile by group size (party, dungeon, raid sizes).
+- New: Spotlight - up to 15 extra raid frames for chosen players.
+- New: a new look for the options window, plus a Window Scale slider.
+- New: Elite Icon on the target frame (off by default), Status Icon sets and three more Border / Glow styles.
+- Fixed: Show duration text at < 75%, < 50% and < 25% now works.
+- Fixed: the target's level colour matches the game's own.
+- /reload is enough.
+
 ## 2.4.6
 
 - New: **Ready & Pull** on the Misc tab (Tools box, off by default) - a small two-button widget for group leaders and raid assists. The Ready button starts a ready check and then shows a live count of who has answered on a draining bar; right-click it for a role check instead. The Pull button starts the game's own countdown, the one everyone in the group sees and hears, and right-click cancels it. The widget only appears while you are in a group and hold lead or assist, and it hides itself again the moment you lose it.
