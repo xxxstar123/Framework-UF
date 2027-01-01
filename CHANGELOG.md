@@ -1,5 +1,17 @@
 # Changelog
 
+## 3.0.1
+
+- **Build 301 at a glance**: pet frames with their own options (party and raid), raid pets for the first time, the spell's icon beside every click-casting binding, and Framework Unitframes is now the one Framework addon.
+
+- New: **Pets...** (Party or Raid > Group Layout, the button on the Sorting box's title line). The party pets used to be one Show Pets tick, always the party's size and always beside the column. Now: **Same size as main** off gives the pets their own Width and Height; **Pet Side** puts them right or left of a column (below or above a row) - by default they stay where they always were; **Detached** gives them a frame of their own that you drag in Edit Mode (it starts beside the party); **Show Solo Pet** shows your pet while you are not in a group; **Show debuffs on pets** and **Show highlight debuffs on pets** (both on) take those off the pet frames only. The Show Pets tick on the Sorting box is the same setting and stays.
+
+- New: **raid pets** (Raid > Group Layout > Pets... > Show Raid Pets, off by default). Up to 20 raid pets in a frame of their own, 5 per column, with every raid widget and indicator. Open Edit Mode and drag the Raid Pets box to place them; until then they sit beside the raid frames. They share the pet size and debuff ticks above.
+
+- New: **click casting shows the spell's icon** (Healer tab > Click Casting). Every binding set to Spell shows the spell's icon at the left of its ID box, so you can see what is bound without reading numbers; a spell this character does not have shows a question mark.
+
+- Change: **one Framework addon**. Framework Unitframes (build 3) now installs as `Framework` with `/fw`, in place of the 2.x addon and of the separate test copy. Your build 3 settings come with it: your profiles, party / raid layouts, indicators and click-casting bindings are the same after the switch.
+
 ## 3.0.0 (beta)
 
 - Beta: build 3 of Framework. Back up your settings before trying a beta.
